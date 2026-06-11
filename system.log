@@ -1,0 +1,10 @@
+2026-06-11 10:00:01 INFO Application started successfully
+2026-06-11 10:01:15 INFO User login successful
+2026-06-11 10:02:30 WARNING High memory usage detected: 85%
+2026-06-11 10:03:45 ERROR Database connection failed
+2026-06-11 10:04:00 INFO Retrying database connection
+2026-06-11 10:04:05 INFO Database connection restored
+2026-06-11 10:05:00 WARNING Response time exceeded threshold: 2.5s
+2026-06-11 10:06:00 ERROR API endpoint /users returned 500
+2026-06-11 10:07:00 INFO System running normally
+2026-06-11 10:08:00 INFO Scheduled backup completed
